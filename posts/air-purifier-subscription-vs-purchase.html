@@ -200,9 +200,9 @@
       <p class="res-note" id="icap-out-note">구매 1,662,000원 vs 구독 2,296,800원 — 구매가 634,800원 적습니다(월 8,817원 차이).</p>
       <ul class="res-list">
         <li class="res-row"><span class="k">제품 구매가</span><span class="v" id="icap-out-buy">817,000원</span></li>
-        <li class="res-row"><span class="k">필터 교체 부담 (5회 × 2개)</span><span class="v" id="icap-out-filter">845,000원</span></li>
+        <li class="res-row"><span class="k">필터 교체 부담</span><span class="v" id="icap-out-filter">845,000원 (5회 × 2개)</span></li>
         <li class="res-row is-total"><span class="k">구매 총비용</span><span class="v" id="icap-out-buytotal">1,662,000원</span></li>
-        <li class="res-row is-total"><span class="k">구독 총비용 (72개월)</span><span class="v" id="icap-out-subtotal">2,296,800원</span></li>
+        <li class="res-row is-total"><span class="k">구독 총비용</span><span class="v" id="icap-out-subtotal">2,296,800원 (72개월)</span></li>
         <li class="res-row"><span class="k">월평균 차이</span><span class="v" id="icap-out-permonth">8,817원</span></li>
       </ul>
       <p class="verdict" id="icap-verdict">6년 기준으로는 구매가 634,800원 저렴합니다. 다만 구독에는 방문 케어서비스와 계약 기간 무상 A/S가 포함된다는 점을 함께 보세요.</p>
@@ -236,6 +236,7 @@
     var subTotal = sub * months;
     var diff = subTotal - buyTotal;
     var perMonth = Math.round(Math.abs(diff) / months);
+    var refNote = years !== 6 ? ' (표시된 6년 구독 월 요금을 그대로 적용한 참고값)' : '';
 
     $('icap-out-buy').textContent = won(buy);
     $('icap-out-filter').textContent = buys > 0
@@ -247,17 +248,17 @@
 
     if (diff > 0) {
       $('icap-out-diff').textContent = won(diff);
-      $('icap-out-note').textContent = '구매 ' + won(buyTotal) + ' vs 구독 ' + won(subTotal) + ' — 구매가 ' + won(diff) + ' 적습니다(월 ' + won(perMonth) + ' 차이).';
+      $('icap-out-note').textContent = '구매 ' + won(buyTotal) + ' vs 구독 ' + won(subTotal) + ' — 구매가 ' + won(diff) + ' 적습니다(월 ' + won(perMonth) + ' 차이).' + refNote;
       $('icap-verdict').className = 'verdict';
       $('icap-verdict').textContent = years + '년 기준으로는 구매가 ' + won(diff) + ' 저렴합니다. 다만 구독에는 방문 케어서비스와 계약 기간 무상 A/S가 포함된다는 점을 함께 보세요.';
     } else if (diff < 0) {
       $('icap-out-diff').textContent = won(-diff);
-      $('icap-out-note').textContent = '구매 ' + won(buyTotal) + ' vs 구독 ' + won(subTotal) + ' — 구독이 ' + won(-diff) + ' 적습니다(월 ' + won(perMonth) + ' 차이).';
+      $('icap-out-note').textContent = '구매 ' + won(buyTotal) + ' vs 구독 ' + won(subTotal) + ' — 구독이 ' + won(-diff) + ' 적습니다(월 ' + won(perMonth) + ' 차이).' + refNote;
       $('icap-verdict').className = 'verdict';
       $('icap-verdict').textContent = years + '년 기준으로는 구독이 ' + won(-diff) + ' 저렴합니다. 케어서비스와 무상 A/S까지 생각하면 구독 쪽이 더 유리할 수 있어요.';
     } else {
       $('icap-out-diff').textContent = '0원';
-      $('icap-out-note').textContent = '구매 ' + won(buyTotal) + '와 구독 ' + won(subTotal) + '이 같습니다.';
+      $('icap-out-note').textContent = '구매 ' + won(buyTotal) + '와 구독 ' + won(subTotal) + '이 같습니다.' + refNote;
       $('icap-verdict').className = 'verdict';
       $('icap-verdict').textContent = years + '년 기준으로 구매와 구독 총비용이 같습니다. 케어서비스·무상 A/S 포함 여부로 결정하세요.';
     }
