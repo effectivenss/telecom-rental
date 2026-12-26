@@ -1358,3 +1358,40 @@ body:not(.print-body) { color: var(--ink); background: var(--bg); }
 @media (prefers-reduced-motion: reduce) {
   .back-to-top { transition: none; transform: none; }
 }
+
+/* ===== 한 줄 결론 (tldr) — 2026-12-27 통일 규칙 ===== */
+.callout p.tldr-intro { font-size: .98rem; font-weight: 700; line-height: 1.62; color: var(--brand); margin: 2px 0 8px; }
+.callout p.tldr-item { font-size: .97rem; line-height: 1.6; margin: 0 0 4px; }
+.callout p.tldr-item:last-of-type { margin-bottom: 0; }
+.callout p.tldr-intro strong,
+.callout p.tldr-item strong {
+  color: var(--brand);
+  background: linear-gradient(transparent 60%, color-mix(in srgb, var(--accent-2) 42%, transparent) 60%);
+  padding: 0 2px;
+}
+.callout p.tldr-core {
+  font-size: 1.02rem; font-weight: 800; line-height: 1.58; letter-spacing: -.01em;
+  color: var(--brand); background: var(--surface);
+  border: 1px solid var(--border-strong); border-left: 4px solid var(--brand);
+  border-radius: 10px; padding: 10px 14px; margin: 8px 0 2px;
+}
+.callout p.tldr-core strong {
+  color: var(--brand);
+  background: linear-gradient(transparent 60%, color-mix(in srgb, var(--accent-2) 42%, transparent) 60%);
+  padding: 0 2px;
+}
+@media (max-width: 560px) {
+  .callout p.tldr-intro, .callout p.tldr-item { font-size: .93rem; }
+  .callout p.tldr-core { font-size: .96rem; padding: 9px 12px; }
+}
+
+/* ===== 애드센스 슬롯 자리 (승인 전 hidden 속성으로 숨김) ===== */
+.ad-slot { margin: 1.6em 0; text-align: center; }
+.ad-slot[hidden] { display: none !important; }
+.ad-slot:not([hidden]) { min-height: 250px; }
+@media (max-width: 640px) {
+  .ad-slot:not([hidden]) { min-height: 280px; }
+}
+
+/* ===== 인라인 계산기 결과 행 숨김 (display:flex 덮어쓰기) ===== */
+.ic-box .res-row[hidden] { display: none !important; }
