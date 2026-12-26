@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>휴대폰 선택약정 25% 요금할인 — 12개월 vs 24개월 총 할인액과 중도 해지 할인반환금 계산 | 요금리포트</title>
+  <meta name="description" content="휴대폰 선택약정 25% 요금할인의 계산 공식과 12개월·24개월 약정의 차이, 중도 해지 때 내는 할인반환금 산식(KT·SK텔레콤·LG유플러스)을 공식 안내 기준으로 정리했습니다.">
+  <meta name="author" content="요금리포트 편집부">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://effectivenss.github.io/telecom-rental/posts/choice-discount-25-penalty.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="요금리포트">
+  <meta property="og:title" content="휴대폰 선택약정 25% 요금할인 — 12개월 vs 24개월 총 할인액과 중도 해지 할인반환금 계산 | 요금리포트">
+  <meta property="og:description" content="휴대폰 선택약정 25% 요금할인의 계산 공식과 12개월·24개월 약정의 차이, 중도 해지 때 내는 할인반환금 산식(KT·SK텔레콤·LG유플러스)을 공식 안내 기준으로 정리했습니다.">
+  <meta property="og:url" content="https://effectivenss.github.io/telecom-rental/posts/choice-discount-25-penalty.html">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://effectivenss.github.io/telecom-rental/assets/thumbs/choice-discount-25-penalty.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="휴대폰 선택약정 25% 요금할인 — 12개월 vs 24개월 총 할인액과 중도 해지 할인반환금 계산 대표 이미지">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://effectivenss.github.io/telecom-rental/assets/thumbs/choice-discount-25-penalty.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "휴대폰 선택약정 25% 요금할인 — 12개월 vs 24개월 총 할인액과 중도 해지 할인반환금 계산",
+  "description": "휴대폰 선택약정 25% 요금할인의 계산 공식과 12개월·24개월 약정의 차이, 중도 해지 때 내는 할인반환금 산식(KT·SK텔레콤·LG유플러스)을 공식 안내 기준으로 정리했습니다.",
+  "image": [
+    "https://effectivenss.github.io/telecom-rental/assets/thumbs/choice-discount-25-penalty.png"
+  ],
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "author": {
+    "@type": "Organization",
+    "name": "요금리포트 편집부",
+    "url": "https://effectivenss.github.io/telecom-rental/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "요금리포트",
+    "url": "https://effectivenss.github.io/telecom-rental/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://effectivenss.github.io/telecom-rental/posts/choice-discount-25-penalty.html"
+  },
+  "articleSection": "약정·위약금 체크",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "선택약정 25% 할인·할인반환금 계산기",
+  "description": "요금제 월정액과 약정기간(12·24개월), 사용한 개월 수를 입력해 월 할인액, 누적 할인액, 예상 할인반환금을 계산합니다.",
+  "url": "https://effectivenss.github.io/telecom-rental/posts/choice-discount-25-penalty.html#ic-choice",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "browserRequirements": "HTML5 · JavaScript",
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "KRW"
+  },
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Organization",
+    "name": "요금리포트 편집부",
+    "url": "https://effectivenss.github.io/telecom-rental/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "요금리포트",
+    "url": "https://effectivenss.github.io/telecom-rental/"
+  }
+}
+  </script>
+  <meta name="theme-color" content="#0a3f3e">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="page-post">
+<a class="skip-link" href="#content">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"><svg class="mark-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8c3.7 4.2 6.2 7.1 6.2 10.4a6.2 6.2 0 0 1-12.4 0c0-3.3 2.5-6.2 6.2-10.4Z"/><path d="M8.4 13.6c1 1.7 2.3 2.6 3.6 2.6s2.6-.9 3.6-2.6" stroke="var(--svg-accent)" stroke-width="1.8"/></svg></span>
+      <span class="brand-text"><strong>요금리포트</strong><small>인터넷 가입·약정, 정수기·가전 렌탈 요금 비교</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="../index.html#categories">카테고리</a>
+      <a href="../calculators/rental-penalty-calc.html">계산기</a>
+      <a href="../about.html">소개</a>
+      <a class="nav-contact" href="../contact.html">광고·제휴 문의</a>
+    </nav>
+  </div>
+</header>
+<main id="content" class="post-wrap container">
+  <article class="post">
+    <nav class="breadcrumb" aria-label="위치 경로">
+      <a href="../index.html">홈</a>
+      <span aria-hidden="true">›</span>
+      <a href="../index.html?cat=contract">약정·위약금 체크</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">휴대폰 선택약정 25% 요금할인 — 12개월 vs 24개월 총 할인액과 중도 해지 할인반환금 계산</span>
+    </nav>
+    <header class="post-header">
+      <span class="badge">약정·위약금 체크</span>
+      <h1>휴대폰 선택약정 25% 요금할인 — 12개월 vs 24개월 총 할인액과 중도 해지 할인반환금 계산</h1>
+      <p class="post-lead">"선택약정으로 매달 25% 할인받고 있는데, 중간에 해지하면 얼마나 물어내야 하지?" 요금제 월정액의 25%를 깎아 주는 선택약정은 12개월과 24개월 모두 할인율이 같습니다. 다른 건 약정이 끝나는 시점과 <strong>중도 해지 때 돌려내는 할인반환금</strong>이에요. 공식 안내에 나온 공식 그대로 계산해 봤습니다.</p>
+      <div class="post-meta">
+        <span>작성 요금리포트 편집부</span><span>·</span>
+        <time datetime="2026-12-26">2026년 12월 26일</time><span>·</span>
+        <span>읽는 시간 약 9분</span>
+      </div>
+      <p class="post-note">기준일: 2026년 12월 26일. 요금제·약정 조건·통신사 정책은 바뀔 수 있으므로 가입·해지 전에 통신사 공식 안내와 고객센터 조회값을 꼭 확인하세요.</p>
+    </header>
+    <div class="post-body">
+
+<figure class="post-thumb">
+  <img src="../assets/thumbs/choice-discount-25-penalty.png" alt="휴대폰 선택약정 25% 요금할인 — 12개월 vs 24개월 총 할인액과 중도 해지 할인반환금 계산 대표 이미지" loading="eager" width="1200" height="630" decoding="async" style="max-width:100%;height:auto;">
+</figure>
+<div class="kpi-grid">
+  <div class="kpi"><span class="kpi-label">선택약정 요금할인율</span><strong>25%</strong><small>12개월·24개월 약정 모두 같음</small></div>
+  <div class="kpi"><span class="kpi-label">반환금 100% 구간</span><strong>24개월 6개월 / 12개월 3개월</strong><small>그 뒤부터 남은 기간 비율만큼</small></div>
+  <div class="kpi"><span class="kpi-label">24개월 약정 반환금 최대</span><strong>17만 8,000원</strong><small>월 89,000원 요금제·12개월째 해지</small></div>
+  <div class="kpi"><span class="kpi-label">12개월 약정 반환금 최대</span><strong>8만 9,000원</strong><small>같은 요금제·6개월째 해지</small></div>
+</div>
+
+<div class="callout">
+<strong>이 글에서 쓰는 자료</strong>
+<p>과학기술정보통신부 보도자료(2021년 5월, 2018년 3월), KT 다이렉트샵·고객센터의 ‘요금할인 25%(선택약정)’ 안내, SK텔레콤 T world ‘선택약정할인제도’ 안내, LG유플러스 ‘선택약정 할인’ 안내를 바탕으로 썼습니다. 통신사 안내에 적힌 할인 공식과 할인반환금 산식을 그대로 옮겼고, 실제 청구액은 가입 시점과 이용 일수에 따라 달라질 수 있습니다.</p>
+</div>
+
+<div class="toc">
+<strong>이 글의 목차</strong>
+<ol>
+  <li><a href="#s1">선택약정 25%, 어떤 제도인가요</a></li>
+  <li><a href="#s2">12개월 vs 24개월 — 할인율은 같아도 다른 것</a></li>
+  <li><a href="#s3">월 할인액, 이렇게 계산합니다</a></li>
+  <li><a href="#s4">중도 해지 할인반환금 계산법</a></li>
+  <li><a href="#s5">해지 말고도 반환금이 나오는 경우</a></li>
+  <li><a href="#s6">반환금을 줄이는 방법과 해지 전 체크리스트</a></li>
+  <li><a href="#s7">자주 묻는 질문</a></li>
+</ol>
+</div>
+
+<div class="ic-box" id="ic-choice">
+  <div class="ic-head">
+    <span class="ic-kicker">바로 계산 · 선택약정 25% 할인 · 할인반환금</span>
+    <strong>내 요금제로 선택약정 할인액과 중도 해지 할인반환금 계산</strong>
+    <span class="ic-sub">요금제 월정액과 약정기간(12·24개월), 사용한 개월 수를 넣으면 월 할인액·누적 할인액·예상 할인반환금이 이 자리에서 바로 계산됩니다. 같은 기간을 썼을 때 12개월 약정과 24개월 약정의 반환금도 나란히 보여 드립니다.</span>
+  </div>
+  <div class="ic-body">
+    <div class="ic-inputs">
+      <div class="field">
+        <label for="icc-monthly">요금제 월정액 (원, 부가세 포함)</label>
+        <input id="icc-monthly" type="number" inputmode="numeric" min="0" step="1000" value="89000">
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <span class="label" id="icc-term-label">약정기간</span>
+          <div class="seg" role="group" aria-labelledby="icc-term-label">
+            <button type="button" data-term="12" aria-pressed="false">12개월</button>
+            <button type="button" data-term="24" aria-pressed="true">24개월</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="icc-used">사용한 개월 수</label>
+          <input id="icc-used" type="number" inputmode="numeric" min="0" max="24" step="1" value="9">
+        </div>
+      </div>
+      <p class="hint">월 할인액은 월정액 × 25%로 계산합니다(원 단위 반올림). 요금약정할인이 따로 있는 LTE 요금제는 (월정액 − 요금약정할인) × 25%라서 실제 금액이 조금 다를 수 있습니다.</p>
+      <div class="calc-alert" id="icc-alert" hidden></div>
+    </div>
+    <aside class="ic-result" aria-live="polite">
+      <p class="res-kicker">예상 할인반환금</p>
+      <p class="res-main" id="icc-out-refund">166,875원</p>
+      <p class="res-note" id="icc-out-note">누적 할인 200,250원 × 잔여 15개월 ÷ (24개월 − 6개월)</p>
+      <ul class="res-list">
+        <li class="res-row"><span class="k">월 할인액 (25%)</span><span class="v" id="icc-out-monthly">22,250원</span></li>
+        <li class="res-row"><span class="k">누적 할인액</span><span class="v" id="icc-out-cum">200,250원</span></li>
+        <li class="res-row"><span class="k">남은 약정기간</span><span class="v" id="icc-out-remain">15개월</span></li>
+        <li class="res-row"><span class="k">약정 만료까지 받을 총 할인</span><span class="v" id="icc-out-total">534,000원</span></li>
+        <li class="res-row"><span class="k">같은 기간, 12개월 약정 반환금</span><span class="v" id="icc-out-r12">66,750원</span></li>
+        <li class="res-row is-total"><span class="k">같은 기간, 24개월 약정 반환금</span><span class="v" id="icc-out-r24">166,875원</span></li>
+      </ul>
+      <p class="verdict" id="icc-verdict">24개월 약정으로 9개월 쓰고 해지하면 166,875원을 돌려내야 합니다. 같은 시점에 12개월 약정이었다면 66,750원으로 100,125원 적습니다.</p>
+    </aside>
+  </div>
+  <p class="ic-foot">모의 계산 참고용이며 실제 세액·위약금·수당은 기관·약관·개별 조건에 따라 달라질 수 있습니다. 실제 할인반환금은 해지 예정일 기준 일수와 그동안 받은 할인액으로 통신사가 계산한 금액이 우선합니다.</p>
+</div>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var num = function (el) { var v = parseFloat(el.value); return isFinite(v) ? v : 0; };
+  var won = function (n) { return Math.round(n).toLocaleString('ko-KR') + '원'; };
+
+  var term = 24;
+  var termBtns = Array.prototype.slice.call(document.querySelectorAll('#ic-choice [data-term]'));
+  var monthlyEl = $('icc-monthly'), usedEl = $('icc-used');
+
+  function refund(termMonths, usedMonths, cum) {
+    if (usedMonths >= termMonths) return 0;
+    var free = termMonths === 24 ? 6 : 3;
+    var ratio = (termMonths - usedMonths) / (termMonths - free);
+    if (ratio > 1) ratio = 1;
+    return Math.round(cum * ratio);
+  }
+
+  function calc() {
+    var monthly = Math.max(0, num(monthlyEl));
+    var used = Math.max(0, Math.round(num(usedEl)));
+    var discount = Math.round(monthly * 0.25);
+    var cum = discount * used;
+    var r12 = refund(12, used, discount * Math.min(used, 12));
+    var r24 = refund(24, used, cum);
+    var is12 = term === 12;
+    var main = is12 ? r12 : r24;
+    var remain = Math.max(0, term - used);
+    var free = term === 24 ? 6 : 3;
+    var total = discount * term;
+
+    $('icc-out-refund').textContent = won(main);
+    if (used === 0) {
+      $('icc-out-note').textContent = '사용한 개월 수를 넣으면 그 시점까지 받은 할인액과 반환금이 계산됩니다.';
+    } else if (main === 0) {
+      $('icc-out-note').textContent = '약정기간을 다 채웠거나 넘겨서 반환금은 0원입니다';
+    } else if (used <= free) {
+      $('icc-out-note').textContent = '누적 할인 ' + won(cum) + ' × 100% (약정 후 ' + free + '개월까지는 받은 할인을 전액 반환)';
+    } else {
+      $('icc-out-note').textContent = '누적 할인 ' + won(cum) + ' × 잔여 ' + remain + '개월 ÷ (' + term + '개월 − ' + free + '개월)';
+    }
+    $('icc-out-monthly').textContent = won(discount);
+    $('icc-out-cum').textContent = won(cum);
+    $('icc-out-remain').textContent = remain + '개월';
+    $('icc-out-total').textContent = won(total);
+    $('icc-out-r12').textContent = won(r12);
+    $('icc-out-r24').textContent = won(r24);
+
+    var verdictEl = $('icc-verdict');
+    if (used === 0) {
+      verdictEl.className = 'verdict';
+      verdictEl.textContent = '요금제 월정액과 사용 개월 수를 넣어 보세요. 지금 예시는 월 89,000원 요금제(월 할인 22,250원)를 24개월 약정으로 9개월 쓴 경우입니다.';
+    } else if (used >= term) {
+      verdictEl.className = 'verdict';
+      verdictEl.textContent = '약정기간(' + term + '개월)을 다 채웠습니다. 이 시점에 해지하면 할인반환금은 0원입니다. 다만 약정이 끝나면 요금할인도 멈추니 재약정 안내 문자를 확인하세요.';
+    } else if (is12) {
+      if (used < 12) {
+        var diff12 = r24 - r12;
+        verdictEl.className = diff12 > 0 ? 'verdict is-warn' : 'verdict';
+        if (diff12 > 0) {
+          verdictEl.textContent = '12개월 약정으로 ' + used + '개월 쓰고 해지하면 ' + won(r12) + '입니다. 같은 시점의 24개월 약정이라면 ' + won(r24) + '으로 ' + won(diff12) + ' 더 많습니다.';
+        } else {
+          verdictEl.textContent = '12개월 약정으로 ' + used + '개월 쓰고 해지하면 ' + won(r12) + '입니다. 같은 시점의 24개월 약정도 반환금이 같습니다.';
+        }
+      } else {
+        verdictEl.className = 'verdict';
+        verdictEl.textContent = '12개월 약정은 이미 만료돼 반환금이 0원입니다. 24개월 약정이었다면 ' + won(r24) + '을 돌려내야 합니다.';
+      }
+    } else {
+      if (used < 12) {
+        var diff24 = r24 - r12;
+        verdictEl.className = diff24 > 0 ? 'verdict' : 'verdict';
+        if (diff24 > 0) {
+          verdictEl.textContent = '24개월 약정으로 ' + used + '개월 쓰고 해지하면 ' + won(r24) + '을 돌려내야 합니다. 같은 시점에 12개월 약정이었다면 ' + won(r12) + '으로 ' + won(diff24) + ' 적습니다.';
+        } else {
+          verdictEl.textContent = '24개월 약정으로 ' + used + '개월 쓰고 해지하면 ' + won(r24) + '입니다. 같은 시점의 12개월 약정도 반환금이 같습니다.';
+        }
+      } else if (used === 12) {
+        verdictEl.className = 'verdict is-warn';
+        verdictEl.textContent = '24개월 약정으로 12개월 쓰고 해지하면 ' + won(r24) + '을 돌려내야 합니다. 같은 시점에 12개월 약정이었다면 이미 만료돼 반환금이 0원입니다.';
+      } else {
+        verdictEl.className = 'verdict';
+        verdictEl.textContent = '24개월 약정으로 ' + used + '개월 쓰고 해지하면 ' + won(r24) + '입니다. 12개월 약정은 이미 만료돼 반환금이 0원입니다.';
+      }
+    }
+
+    var alertEl = $('icc-alert');
+    var msgs = [];
+    if (used > 24) {
+      msgs.push('사용한 개월 수가 24개월보다 큽니다. 약정기간을 넘긴 기간은 계산하지 않고 반환금을 0원으로 두었습니다.');
+    } else if (used > term) {
+      msgs.push('사용한 개월 수가 선택한 약정기간(' + term + '개월)보다 큽니다. 약정기간을 넘기면 반환금은 0원으로 계산됩니다.');
+    }
+    msgs.push('실제 반환금은 일수로 계산합니다. 24개월 약정은 730일 − 180일 = 550일, 12개월 약정은 365일 − 90일 = 275일을 기준으로 하므로 월 단위로 단순화한 금액과 몇천 원 차이가 날 수 있습니다.');
+    alertEl.hidden = false;
+    alertEl.textContent = msgs.join(' ');
+  }
+
+  termBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      term = parseInt(btn.getAttribute('data-term'), 10) || 24;
+      termBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      calc();
+    });
+  });
+  [monthlyEl, usedEl].forEach(function (el) { el.addEventListener('input', calc); });
+  calc();
+})();
+</script>
+
+<section id="s1">
+<h2>1. 선택약정 25%, 어떤 제도인가요 📱</h2>
+<p>휴대폰을 새로 살 때 통신사에서 받는 <strong>단말기 지원금(공시지원금)</strong> 대신, 매달 내는 통신요금을 25% 깎아 주는 제도가 있어요. 정식 이름은 <strong>‘지원금에 상응하는 요금할인’</strong>이고, 흔히 <strong>선택약정 할인</strong>이라고 부릅니다.</p>
+<p>과학기술정보통신부에 따르면 이 제도는 2014년 10월에 시작됐고, 2017년 9월에 할인율이 20%에서 <strong>25%</strong>로 올라갔어요. 2021년 3월 기준으로 2,765만 명이 이용하고 있었을 만큼 흔한 할인이지만, 막상 “내 약정이 몇 개월이지?” “해지하면 얼마를 내지?”를 정확히 아는 사람은 많지 않습니다.</p>
+<p>누가 가입할 수 있을까요? 통신사 공식 안내에 적힌 대상을 보면 이래요.</p>
+<ul>
+  <li>단말기 지원금을 받지 않고 산 <strong>자급제폰·중고폰</strong>으로 가입하는 경우</li>
+  <li>지원금을 받았더라도 <strong>개통 후 24개월이 지난 단말</strong>을 쓰는 경우</li>
+  <li>기존 약정이 끝나 같은 단말로 <strong>재약정</strong>하는 경우</li>
+</ul>
+<p>약정기간은 <strong>12개월 또는 24개월</strong> 중에 고르면 됩니다. KT는 ‘12개월(추가 12개월 사전예약)’, LG유플러스는 ‘12+12개월’처럼 첫 12개월이 끝나면 자동으로 12개월을 더 이어 주는 예약 방식을 함께 운영해요. 두 번째 약정은 첫 약정이 끝나기 전 언제든 할인반환금 없이 취소할 수 있다는 게 LG유플러스 안내의 설명입니다.</p>
+<div class="callout">
+<strong>내 단말이 가입 대상인지 미리 확인하는 방법</strong>
+<p>스마트폰 키패드에 <strong>*#06#</strong>을 입력하면 나오는 <strong>IMEI 번호</strong>를 통신요금정보포털 <strong>스마트초이스(smartchoice.or.kr)</strong>의 ‘요금할인 대상단말기 조회’에 넣어 보면 가입 가능 여부를 확인할 수 있어요. 가입은 통신사 홈페이지·앱, 대리점, 고객센터(휴대폰 114)에서 할 수 있습니다.</p>
+</div>
+<div class="table-wrap">
+<table>
+  <caption>통신 3사 선택약정(요금할인 25%) 안내 비교 — 각 사 공식 페이지 기준</caption>
+  <thead><tr><th>구분</th><th>KT</th><th>SK텔레콤</th><th>LG유플러스</th></tr></thead>
+  <tbody>
+    <tr><th>할인 공식</th><td data-label="KT">월정액의 25%<br><small>스폰서 요금할인이 있으면 적용 후 월정액 기준</small></td><td data-label="SK텔레콤">(월정액 − 기본 요금약정 할인액) × 25%</td><td data-label="LG유플러스">(월정액 − 요금약정할인 금액) × 25%<br><small>약정할인 없는 요금제는 월정액 × 25%</small></td></tr>
+    <tr><th>약정기간</th><td data-label="KT">12개월·24개월<br><small>12개월은 추가 12개월 사전예약</small></td><td data-label="SK텔레콤">12개월·24개월</td><td data-label="LG유플러스">12개월·24개월·12+12개월</td></tr>
+    <tr><th>공식 예시</th><td data-label="KT">LTE 데이터 선택 54.8<br>54,890원 → 월 13,750원 할인<br>실제 납부 41,140원</td><td data-label="SK텔레콤">5GX프라임<br>89,000원 → 월 22,250원 할인<br>실제 납부 66,750원</td><td data-label="LG유플러스">추가 요금 걱정 없는 데이터 49<br>월 12,250원 할인</td></tr>
+  </tbody>
+</table>
+</div>
+<p>통신사 안내 기준으로 할인율은 <strong>약정 기간과 상관없이 똑같이 25%</strong>입니다. 금액은 부가세를 포함한 기준이에요.</p>
+</section>
+
+<section id="s2">
+<h2>2. 12개월 vs 24개월 — 할인율은 같아도 다른 것 🗓️</h2>
+<p>“12개월이 좋아요, 24개월이 좋아요?”라는 질문을 많이 받습니다. 결론부터 말하면 <strong>매달 받는 할인액은 같습니다.</strong> LG유플러스는 안내문에 “선택약정할인율은 약정 기간에 상관없이 동일합니다”라고 적어 두었어요. 그런데 왜 사람마다 12개월을 추천할까요? <strong>약정을 다 채우지 못하고 해지할 때의 부담</strong>이 다르기 때문입니다.</p>
+<p>SK텔레콤 T world 안내에는 이런 문장이 있습니다. “중도 해지 시점에 따라 <strong>24개월 약정 할인반환금이 12개월 약정 할인반환금보다 더 많을 수 있습니다.</strong>” KT 고객센터도 12개월(추가 12개월 사전예약)에 대해 “12개월 약정 기준으로 할인반환금이 청구되어 <strong>24개월 약정에 비해 중도 해지 시 위약금이 적습니다</strong>”라고 설명합니다.</p>
+<div class="table-wrap">
+<table>
+  <caption>12개월 약정과 24개월 약정의 차이 (공식 안내 기준)</caption>
+  <thead><tr><th>비교 항목</th><th>12개월 약정</th><th>24개월 약정</th></tr></thead>
+  <tbody>
+    <tr><th>요금할인율</th><td data-label="12개월 약정">25%</td><td data-label="24개월 약정">25% (같음)</td></tr>
+    <tr><th>반환금 100% 구간</th><td data-label="12개월 약정">약정 후 3개월까지</td><td data-label="24개월 약정">약정 후 6개월까지</td></tr>
+    <tr><th>반환금 비율</th><td data-label="12개월 약정">잔여 약정기간 ÷ (약정기간 − 90일)</td><td data-label="24개월 약정">잔여 약정기간 ÷ (약정기간 − 180일)</td></tr>
+    <tr><th>월 89,000원 요금제 기준<br>반환금 최대</th><td data-label="12개월 약정"><strong>89,000원</strong><br><small>6개월째 해지</small></td><td data-label="24개월 약정"><strong>178,000원</strong><br><small>12개월째 해지</small></td></tr>
+    <tr><th>약정 만료까지 받는 할인</th><td data-label="12개월 약정">267,000원<br><small>22,250원 × 12개월</small></td><td data-label="24개월 약정">534,000원<br><small>22,250원 × 24개월</small></td></tr>
+    <tr><th>이어 쓰는 방법</th><td data-label="12개월 약정">만료 전에 재약정 예약(통신사별 운영)<br><small>LG유플러스·KT는 12+12 사전예약 있음</small></td><td data-label="24개월 약정">만료 180일 전부터 재약정 예약 가능(LG유플러스 기준)</td></tr>
+  </tbody>
+</table>
+</div>
+<p>또 하나 다른 점이 있어요. <strong>일시정지를 했을 때의 처리</strong>입니다. KT 안내는 “정지 기간 중에는 요금할인이 제공되지 않고 해당 기간은 약정기간에 포함된다”고 하고, LG유플러스 안내는 “정지 기간은 약정 이용기간에서 제외되며 그 기간만큼 약정 만료일이 연장된다”고 합니다. 오래 정지할 일이 있다면 가입할 때 통신사에 한 번 물어보는 게 좋아요.</p>
+</section>
+
+<section id="s3">
+<h2>3. 월 할인액, 이렇게 계산합니다 🧮</h2>
+<p>할인반환금을 구하려면 먼저 <strong>매달 얼마를 할인받았는지</strong> 알아야 해요. 공식은 통신사마다 표현이 조금 다르지만 뜻은 거의 같습니다.</p>
+<div class="callout">
+<strong>월 할인액 계산 공식</strong>
+<p><strong>SK텔레콤</strong> = (월정액 − 기본 요금약정 할인액) × 25%<br>
+<strong>LG유플러스</strong> = (가입한 요금제 월정액 − 요금약정할인 금액) × 25%<br>
+<strong>KT</strong> = 월정액의 25% (기본 스폰서 요금할인이 있으면 적용 후 월정액 기준)</p>
+</div>
+<p>5G 요금제 중 요금약정할인이 따로 없는 요금제는 <strong>월정액 × 25%</strong>로 계산하면 됩니다. 예를 들어 월 89,000원짜리 SK텔레콤 5GX프라임 요금제라면 89,000 × 25% = <strong>월 22,250원</strong>이 할인되고, 실제로 내는 돈은 66,750원이에요. 공식 안내의 예시 그대로입니다.</p>
+<p>KT의 LTE 요금제는 요금약정할인을 뺀 뒤 25%를 곱합니다. KT 안내의 예시처럼 LTE 데이터 선택 54.8(월 54,890원)은 1년 약정이든 2년 약정이든 <strong>월 13,750원</strong>이 할인되어 41,140원을 냅니다. 이처럼 할인액이 요금제마다 조금씩 다를 수 있으니, 고지서나 통신사 앱에 찍힌 <strong>‘선택약정 할인’ 금액</strong>을 직접 확인하는 게 가장 정확해요.</p>
+</section>
+
+<section id="s4">
+<h2>4. 중도 해지 할인반환금 계산법 🔁</h2>
+<p>선택약정을 다 채우지 못하고 해지하면 그동안 할인받은 돈의 일부를 돌려줘야 합니다. 이걸 <strong>할인반환금</strong>이라고 하고, 흔히 ‘선택약정 위약금’이라고 부릅니다. 단말기 할부금과는 전혀 다른 돈이에요.</p>
+<p>2018~2020년 이후 가입자는 통신 3사가 같은 모양의 식을 씁니다. <strong>이미 받은 할인 누계액에, 남은 약정기간 비율을 곱하는</strong> 구조예요.</p>
+<div class="table-wrap">
+<table>
+  <caption>선택약정 할인반환금 산식 (KT 2018년 9월 1일 이후 · LG유플러스 2020년 2월 1일 이후 · SK텔레콤 T world 안내)</caption>
+  <thead><tr><th>약정기간</th><th>약정 이용기간</th><th>할인반환금</th></tr></thead>
+  <tbody>
+    <tr><th>24개월</th><td data-label="약정 이용기간">약정 후 0~6개월 이하</td><td data-label="할인반환금">총 약정할인 누계액 × <strong>100%</strong></td></tr>
+    <tr><th>24개월</th><td data-label="약정 이용기간">약정 후 7개월 이상</td><td data-label="할인반환금">총 약정할인 누계액 × {잔여약정기간 ÷ (약정기간 − 180일)}</td></tr>
+    <tr><th>12개월</th><td data-label="약정 이용기간">약정 후 0~3개월 이하</td><td data-label="할인반환금">총 약정할인 누계액 × <strong>100%</strong></td></tr>
+    <tr><th>12개월</th><td data-label="약정 이용기간">약정 후 4개월 이상</td><td data-label="할인반환금">총 약정할인 누계액 × {잔여약정기간 ÷ (약정기간 − 90일)}</td></tr>
+  </tbody>
+</table>
+</div>
+<p>여기서 많이 헷갈리는 부분! 반환금은 <strong>‘남은 개월 수 × 월 할인액’이 아닙니다.</strong> 지금까지 받은 할인 누계액에 남은 기간의 비율을 곱하는 거예요. 그래서 쓴 기간이 길어질수록 누계액은 커지는데 비율은 작아져서, <strong>반환금은 약정 중간쯤에서 가장 커졌다가 만료일에 가까워질수록 줄어듭니다.</strong></p>
+<div class="callout">
+<strong>통신사 공식 예시로 따라 해 보기</strong>
+<p><strong>LG유플러스 예시</strong> — 월 12,250원 할인(데이터 49), 24개월 약정, <strong>9개월 사용 후 해지</strong><br>
+(12,250원 × 9개월) × {15개월 ÷ (24개월 − 6개월)} = 110,250원 × 15/18 = <strong>91,875원</strong></p>
+<p><strong>KT 예시</strong> — 월 17,250원 할인(데이터ON 비디오 플러스), 2년 약정, <strong>15개월 사용 후 해지</strong><br>
+(17,250원 × 15개월) × {9개월 ÷ (24개월 − 6개월)} = 258,750원 × 9/18 = <strong>129,375원</strong></p>
+</div>
+<figure class="post-figure">
+  <img src="../assets/charts/choice-discount-25-penalty-summary.png" alt="한눈에 보는 핵심 요약. 선택약정 요금할인율 25% / 24개월 약정 반환금 최대 17만 8,000원 / 12개월 약정 반환금 최대 8만 9,000원 / 반환금 100% 구간 24개월 6개월·12개월 3개월" loading="lazy" width="1000" height="560" decoding="async" style="max-width:100%;height:auto;">
+  <figcaption>그림 1. 휴대폰 선택약정 25% 핵심 숫자</figcaption>
+</figure>
+<p>이제 월 89,000원 요금제(월 할인 22,250원)를 기준으로 <strong>해지 시점별 반환금</strong>을 표로 정리해 볼게요.</p>
+<div class="table-wrap">
+<table>
+  <caption>월 89,000원 요금제(월 할인 22,250원) 기준, 해지 시점별 예상 할인반환금 (월 단위 단순 계산)</caption>
+  <thead><tr><th>해지 시점</th><th class="num">24개월 약정</th><th class="num">12개월 약정</th></tr></thead>
+  <tbody>
+    <tr><th>3개월</th><td class="num" data-label="24개월 약정">66,750원</td><td class="num" data-label="12개월 약정">66,750원</td></tr>
+    <tr><th>6개월</th><td class="num" data-label="24개월 약정">133,500원</td><td class="num" data-label="12개월 약정"><strong>89,000원</strong></td></tr>
+    <tr><th>9개월</th><td class="num" data-label="24개월 약정">166,875원</td><td class="num" data-label="12개월 약정">66,750원</td></tr>
+    <tr><th>12개월</th><td class="num" data-label="24개월 약정"><strong>178,000원</strong></td><td class="num" data-label="12개월 약정">0원 (만료)</td></tr>
+    <tr><th>15개월</th><td class="num" data-label="24개월 약정">166,875원</td><td class="num" data-label="12개월 약정">0원</td></tr>
+    <tr><th>18개월</th><td class="num" data-label="24개월 약정">133,500원</td><td class="num" data-label="12개월 약정">0원</td></tr>
+    <tr><th>21개월</th><td class="num" data-label="24개월 약정">77,875원</td><td class="num" data-label="12개월 약정">0원</td></tr>
+    <tr><th>24개월</th><td class="num" data-label="24개월 약정">0원 (만료)</td><td class="num" data-label="12개월 약정">0원</td></tr>
+  </tbody>
+</table>
+</div>
+<p>표를 보면 24개월 약정은 <strong>12개월째에 178,000원</strong>으로 가장 많고, 12개월 약정은 <strong>6개월째에 89,000원</strong>으로 가장 많아요. 같은 기간을 쓰고 해지해도 24개월 약정 쪽 반환금이 두 배가량 큰 경우가 많습니다. 중간에 통신사를 옮기거나 요금제를 바꿀 생각이 있다면 이 숫자를 먼저 확인하세요.</p>
+<div class="callout warn">
+<strong>⚠️ 가입 시점이 이르면 계산 방식이 다릅니다</strong>
+<p>KT 안내 기준 <strong>2018년 9월 1일 이전 가입자</strong>는 ‘월별 할인금액 × 이용기간별 반환율’을 모두 더하는 예전 방식을 씁니다. 2년 약정은 0~6개월 100%, 7~12개월 60%, 13~16개월 30%, 17~20개월 −20%, 21~24개월 −45%, 1년 약정은 0~3개월 100%, 4~9개월 50%, 10~12개월 −10%예요. LG유플러스는 2020년 2월 1일 이전 가입자가 이 방식을 씁니다. 내 가입일이 어느 쪽인지 먼저 확인하세요.</p>
+</div>
+</section>
+
+<section id="s5">
+<h2>5. 해지 말고도 반환금이 나오는 경우 ⚠️</h2>
+<p>“해지 안 했는데 왜 위약금이 나오지?” 하는 경우도 많습니다. 선택약정 할인은 <strong>회선을 유지해도</strong> 할인 조건이 깨지면 자동으로 끝나고 반환금이 붙을 수 있어요. LG유플러스 안내에 적힌 반환금 부과 사유는 이렇습니다.</p>
+<ul>
+  <li>약정 기간 중에 <strong>개통을 해지</strong>하거나 약정할인 혜택 이용을 취소한 경우</li>
+  <li>할인 적용이 안 되는 <strong>요금제로 변경</strong>한 경우</li>
+  <li>유심 기변을 제외하고, 선택약정할인이 적용되지 않는 <strong>휴대폰으로 변경</strong>한 경우</li>
+  <li><strong>명의변경</strong>할 때 약정을 이어받지 않은 경우</li>
+</ul>
+<p>SK텔레콤도 중도 회선 해지, 할인 대상이 아닌 단말·요금제로의 변경, 할인 제도 해지, 약정 미승계 명의변경을 반환금 사유로 안내하고, KT도 약정기간 내 해지나 할인 프로그램 가입이 불가한 요금제로 변경하면 할인 프로그램이 종료되고 반환금이 발생할 수 있다고 합니다.</p>
+<p>반대로 반환금을 <strong>청구하지 않는 경우</strong>도 있어요. LG유플러스 안내 기준으로 ① 개통일로부터 <strong>14일 안에</strong> 주 생활지의 통화 품질이 불량해 해지한 경우(구입·제공받은 기기 구성품을 손상 없이 모두 반납해야 함), ② 고객의 사망으로 인한 해지가 해당됩니다.</p>
+<div class="callout warn">
+<strong>요금제를 바꾸기 전에 확인하세요</strong>
+<p>“요금제 하나 바꿨을 뿐인데” 반환금이 나올 수 있습니다. 옮기려는 요금제가 선택약정 할인 대상인지, 변경하면서 약정이 종료되는 건 아닌지 통신사 앱이나 고객센터에서 먼저 확인하는 게 안전해요.</p>
+</div>
+</section>
+
+<section id="s6">
+<h2>6. 반환금을 줄이는 방법과 해지 전 체크리스트 ✅</h2>
+<p>반환금은 해지 <strong>예정일을 기준으로</strong> 통신사가 계산합니다. 미리 조회할 수 있으니 해지하기 전에 확인해 보세요.</p>
+<ul>
+  <li><strong>스마트초이스 ‘할인반환금 조회’</strong> — 통신요금정보포털의 ‘상품별 할인반환금 조회’에서 통신사·요금제·약정기간을 골라 해지 시점별 예상 반환금을 볼 수 있어요.</li>
+  <li><strong>통신사 앱·고객센터</strong> — 통신사 앱의 약정 조회 화면이나 고객센터(휴대폰 114)에서 해지 예정일 기준 예상 금액을 받아 보세요. KT는 선택약정 전담 지원센터(080-232-0114)도 운영합니다.</li>
+  <li><strong>만료 180일 전 재약정 예약</strong> — LG유플러스는 지원금 약정 또는 선택약정 할인 만료 180일 전부터 재약정 예약이 가능하다고 안내합니다. KT는 12개월(추가 12개월 사전예약)을 선택하면 만료 후 자동으로 12개월이 이어집니다.</li>
+  <li><strong>20% 요금할인에서 25%로 갈아탈 때</strong> — 2018년 3월 14일부터 20% 요금할인 가입자가 25%로 재약정하면 잔여 약정기간과 관계없이 기존 약정의 할인반환금 청구를 미뤄 줬습니다. 지금도 재약정 조건이 있는지 통신사에 확인하세요.</li>
+  <li><strong>약정 없이 할인받는 방법</strong> — 약정을 원하지 않으면 약정 없이도 25% 할인에 준하는 <strong>온라인·무약정 요금제</strong>를 이용할 수 있어요. 과학기술정보통신부가 꼽은 예시는 SK텔레콤 ‘언택트 플랜’, KT ‘Y무약정 플랜’, LG유플러스 ‘다이렉트 요금제’입니다.</li>
+</ul>
+<ul class="checklist">
+  <li>내 약정이 <strong>12개월인지 24개월인지</strong>, 가입일이 언제인지 확인했나요?</li>
+  <li>월 <strong>선택약정 할인액</strong>을 고지서·앱에서 확인했나요?</li>
+  <li>해지 <strong>예정일 기준 예상 할인반환금</strong>을 조회했나요?</li>
+  <li>해지하면 <strong>누적 할인액 × 남은 기간 비율</strong>로 계산된다는 점을 알았나요?</li>
+  <li>해지 전에 옮기려는 <strong>요금제가 선택약정 대상</strong>인지 확인했나요?</li>
+  <li>중고폰·자급제폰으로 바꿀 때 <strong>유심 기변</strong>인지 확인했나요?</li>
+  <li>명의변경 시 <strong>약정 승계</strong> 여부를 정했나요?</li>
+  <li>일시정지 기간의 약정 처리 방식을 확인했나요?</li>
+  <li>약정이 곧 끝난다면 <strong>재약정 예약</strong>(만료 180일 전)을 확인했나요?</li>
+  <li>약정 없이 쓰고 싶다면 <strong>온라인·무약정 요금제</strong>와 비교해 봤나요?</li>
+</ul>
+</section>
+
+<section id="s7">
+<h2>7. 자주 묻는 질문 ❓</h2>
+<h3>Q1. 선택약정 할인은 누가 받을 수 있나요?</h3>
+<p>단말기 지원금을 받지 않고 산 자급제폰·중고폰 사용자, 지원금을 받았더라도 개통 후 24개월이 지난 단말 사용자, 기존 약정이 끝나 재약정하는 분이 대상입니다. 내 단말이 대상인지는 스마트초이스에서 IMEI 번호로 조회해 볼 수 있어요.</p>
+<h3>Q2. 12개월과 24개월, 할인율이 다른가요?</h3>
+<p>아니요. 할인율은 약정 기간과 상관없이 25%로 같습니다. 다만 중도 해지할 때 내는 할인반환금은 24개월 약정이 더 큰 경우가 많습니다.</p>
+<h3>Q3. 약정을 다 채우면 위약금이 0원인가요?</h3>
+<p>네. 약정기간을 다 채우고 해지하거나 재약정하면 그동안 받은 할인을 돌려내지 않습니다. 다만 약정이 끝나면 요금할인도 함께 끝나니, 통신사가 보내는 재약정 안내 문자를 확인하는 게 좋아요.</p>
+<h3>Q4. 중간에 요금제를 바꾸면 반환금이 나오나요?</h3>
+<p>선택약정 할인이 적용되는 요금제로 바꾸면 계속 할인을 받습니다. 반면 할인 대상이 아닌 요금제로 바꾸면 할인 프로그램이 종료되면서 반환금이 생길 수 있습니다. 변경 전에 할인 적용 여부를 확인하세요.</p>
+<h3>Q5. 예상 반환금은 어디서 조회하나요?</h3>
+<p>통신요금정보포털 스마트초이스의 ‘상품별 할인반환금 조회’에서 확인할 수 있고, 통신사 앱이나 고객센터(휴대폰 114)에서 해지 예정일 기준 금액을 조회할 수도 있습니다.</p>
+</section>
+
+    </div>
+    <section aria-labelledby="source-title">
+      <h2 id="source-title">출처 및 참고자료</h2>
+      <ul class="source-list">
+      <li>과학기술정보통신부 — <a href="https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&amp;mId=113&amp;mPid=112&amp;nttSeqNo=3180251&amp;sCode=user" rel="noopener noreferrer" target="_blank">보도자료 「선택약정할인(25% 할인) 꼭 받고 통신비 절약하세요!」(2021.5.17)</a></li>
+      <li>대한민국 정책브리핑 — <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148848803" rel="noopener noreferrer" target="_blank">「전화 한 통화로 통신비 25% 절약하세요」(2018.3.14)</a></li>
+      <li>KT 다이렉트샵 — <a href="https://shop.kt.com/content/smart/support/aboutFeeDiscount.html" rel="noopener noreferrer" target="_blank">요금할인 25% (선택약정) 안내</a></li>
+      <li>KT 고객센터 — <a href="https://help.kt.com/servicetip/ServiceTipInfo.do?idx=1032" rel="noopener noreferrer" target="_blank">25% 요금할인 가입·재약정 하고 싶어요</a></li>
+      <li>SK텔레콤 T world — <a href="https://www.tworld.co.kr/web/product/callplan/NA00004430" rel="noopener noreferrer" target="_blank">선택약정할인제도 상품 안내</a></li>
+      <li>LG유플러스 — <a href="https://www.lguplus.com/benefit-uplus/price-discount/B400000003/" rel="noopener noreferrer" target="_blank">요금할인 선택약정 할인 안내</a></li>
+      <li>통신요금정보포털 스마트초이스 — <a href="https://www.smartchoice.or.kr/smc/guide/discountRefundProduct.do" rel="noopener noreferrer" target="_blank">상품별 할인반환금 조회</a></li>
+      </ul>
+    </section>
+
+    <aside class="cp-ad-box" aria-label="추천 상품">
+      <span class="cp-ad-badge">추천 상품</span>
+      <div class="cp-widget-wrap">
+        <script src="https://ads-partners.coupang.com/g.js"></script>
+        <script>
+          new PartnersCoupang.G({"id":1072283,"template":"carousel","trackingCode":"AF4996371","width":"100%","height":"140","tsource":"","container":".cp-widget-wrap"});
+        </script>
+      </div>
+      <p class="cp-disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </aside>
+    <div class="post-footer">
+      <p class="disclosure">이 페이지에는 제휴 링크 및 광고가 포함될 수 있으며, 이를 통해 일정 수수료를 받을 수 있습니다. 콘텐츠의 내용과 평가는 편집 원칙에 따라 독립적으로 작성됩니다.</p>
+      <p class="disclaimer">본 콘텐츠는 일반 정보 제공 목적이며 법률·세무·의료·보험·투자 자문이 아닙니다. 개별 상황은 전문가나 해당 기관에 확인하세요.</p>
+    </div>
+  </article>
+  <section class="more-wrap" aria-labelledby="more-title">
+    <div class="post-nav">
+      <h2 id="more-title">다른 글 보기</h2>
+      <ul>
+        <li><a href="internet-renewal-checklist.html">인터넷 3년 약정 만료 체크리스트 — 재약정 vs 신규 가입, 36개월 총비용으로 비교하는 법</a></li>
+        <li><a href="purifier-rental-early-termination.html">정수기·비데 렌탈 중도 해지 — 위약금 계산법과 의무사용기간 뒤에도 나오는 비용</a></li>
+        <li><a href="air-purifier-subscription-vs-purchase.html">공기청정기 구독 vs 구매 — LG 퓨리케어 6년 총비용 비교 (2026년 12월 기준)</a></li>
+        <li><a href="../index.html#categories">카테고리별 글 모아보기</a></li>
+        <li><a href="../about.html">사이트 소개와 편집 원칙</a></li>
+      </ul>
+      <a href="../index.html">← 전체 글 목록으로 돌아가기</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="footer-mark" aria-hidden="true"><svg class="mark-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8c3.7 4.2 6.2 7.1 6.2 10.4a6.2 6.2 0 0 1-12.4 0c0-3.3 2.5-6.2 6.2-10.4Z"/><path d="M8.4 13.6c1 1.7 2.3 2.6 3.6 2.6s2.6-.9 3.6-2.6" stroke="var(--svg-accent)" stroke-width="1.8"/></svg></span><strong>요금리포트</strong>
+      <p>인터넷 약정과 렌탈 요금을 3년 총비용으로 따져보는 온라인 매거진.</p>
+    </div>
+    <nav aria-label="사이트 안내">
+      <a href="../calculators/rental-penalty-calc.html">계산기</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../contact.html">광고·제휴 문의</a>
+      <a href="../privacy.html">개인정보·쿠키 처리방침</a>
+      <a href="../sitemap.xml">사이트맵</a>
+    </nav>
+    <p class="footer-contact">광고·제휴 문의: <a href="mailto:effective0209@gmail.com">effective0209@gmail.com</a></p>
+    <p class="footer-disclosure">이 사이트는 제휴 링크 및 광고(Google AdSense 등)를 통해 수수료를 받을 수 있으며, 해당 수익은 콘텐츠 제작과 운영에 사용됩니다. 제휴 링크를 이용하면 제휴사가 쿠키를 사용할 수 있습니다. © 2026 요금리포트. All rights reserved.</p>
+    <p class="footer-disclaimer">본 사이트의 콘텐츠는 일반적인 정보 제공을 목적으로 하며 법률·세무·의료·보험·투자 자문이 아닙니다. 요금·약관은 변경될 수 있으니 최종 내용은 공식 안내를 확인하시기 바랍니다.</p>
+  </div>
+</footer>
+<script src="../app.js" defer></script>
+</body>
+</html>
